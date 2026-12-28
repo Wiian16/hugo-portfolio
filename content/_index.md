@@ -79,6 +79,7 @@ _Graduated December 2026_
 {{< skillbox icon="/images/icons/javascript-icon.webp" alt="JavaScript" name="JavaScript" >}}
 {{< skillbox icon="/images/icons/typescript-logo.svg" alt="TypeScript" name="TypeScript" >}}
 {{< skillbox icon="/images/icons/rustacean.svg" alt="Rust" name="Rust" >}}
+{{< skillbox icon="/images/icons/kotlin-icon.svg" alt="Kotlin" name="Kotlin" >}}
 
 {{< skillbox icon="/images/icons/spring.svg" alt="Spring Framework" name="Spring Framework" >}}
 {{< skillbox icon="/images/icons/express.svg" alt="Express.js" name="Express.js" >}}
@@ -89,6 +90,7 @@ _Graduated December 2026_
 {{< skillbox icon="/images/icons/aws-lambda.svg" alt="AWS Lambda" name="AWS Lambda" >}}
 {{< skillbox icon="/images/icons/aws-s3.svg" alt="AWS S3" name="AWS S3" >}}
 {{< skillbox icon="/images/icons/aws-cloudwatch.svg" alt="AWS Cloud Watch" name="AWS Cloud Watch" >}}
+{{< skillbox icon="/images/icons/android-icon.svg" alt="Android" name="Android" >}}
 {{< skillbox icon="/images/icons/linux_icon.svg" alt="Linux" name="Linux/Unix" >}}
 {{< skillbox icon="/images/icons/windows-icon.webp" alt="Windows" name="Windows" >}}
 {{< skillbox icon="/images/icons/raspberry-pi-icon.webp" alt="Raspberry Pi" name="Raspberry Pi" >}}
