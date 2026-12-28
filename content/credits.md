@@ -53,10 +53,26 @@ Images to review:
 - **License or permission:** [CC BY-NC-SA 3.0](https://creativecommons.org/licenses/by-nc-sa/3.0/)
 - **Changes made:** Adjust extra page content and image size
 
+**Image:** [`static/images/icons/C_Programming_Language.svg`](/images/icons/C_Programming_Language.svg)
+
+- **Creator:** ElodinKaldwin
+- **Source:** https://commons.wikimedia.org/wiki/File:C_Programming_Language.svg
+- **License or permission:** Public Domain
+
+**Image:** [`static/images/icons/davinci-resolve-icon.svg`](/images/icons/davinci-resolve-icon.svg)
+
+- **Creator:** Blackmagic Design
+- **Source:** https://commons.wikimedia.org/wiki/File:DaVinci_Resolve_17_logo.svg
+- **License or permission:** Public Domain
+
+**Image:** [`static/images/icons/docker.svg`](/images/icons/docker.svg)
+
+- **Creator:** Docker, Inc
+- **Source:** https://www.docker.com/company/newsroom/media-resources/
+- **License or permission:** Docker and the Docker logo are trademarks or registered trademarks of Docker, Inc. in the United States and/or other countries.
+
 For each icon below, record the original creator or organization, source, applicable license or brand-use terms, and any modifications.
 
-- `static/images/icons/C_Programming_Language.svg`
-- `static/images/icons/davinci-resolve-icon.svg`
 - `static/images/icons/docker.svg`
 - `static/images/icons/express.svg`
 - `static/images/icons/Git_icon.svg`
