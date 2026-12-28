@@ -4,27 +4,33 @@ description: "Sources and attribution for images used on this site."
 draft: false
 ---
 
-# Image Credits
-
 This page is a draft inventory of images used on this site. Fill in each image's creator, original source, license or permission, and any changes made. Remove entries for images you created yourself or no longer use.
 
 ## Profile and project images
 
 Use this entry format:
 
-- **Image:** `static/images/avatar.webp`
-  - **Creator:** [name]
-  - **Source:** [link]
-  - **License or permission:** [license / permission details]
-  - **Changes made:** [none or describe]
+**Image:** [`static/images/avatar.webp`](/images/avatar.webp)
+
+- **Creator:** [name]
+- **Source:** [link]
+- **License or permission:** [license / permission details]
+- **Changes made:** [none or describe]
+
+**Image:** [`static/images/avatar.webp`](/images/avatar.webp)
+
+- **Creator:** Ian McGillivary
+- **Source:** https://ianmcg.dev/images/avatar.webp
+- **Copyright:** © 2026 Ian McGillivary. All rights reserved.
+
+**Image:** [`static/images/avatar-16x9.webp`](/images/avatar-16x9.webp)
+
+- **Creator:** Ian McGillivary
+- **Source:** https://ianmcg.dev/images/avatar.webp
+- **Copyright:** © 2026 Ian McGillivary. All rights reserved.
 
 Images to review:
 
-- `static/images/avatar.webp`
-- `static/images/projects/avatar-16x9.webp`
-- `static/images/projects/hackathon-sp25.png`
-- `static/images/projects/icon.png`
-- `static/images/projects/luddy-hacks.webp`
 - `static/images/projects/graville-law-logo.svg`
 
 ## Skill and technology icons
