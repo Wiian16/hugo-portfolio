@@ -99,7 +99,7 @@ _Graduated December 2026_
 {{< skillbox icon="/images/icons/jenkins.svg" alt="Jenkins" name="Jenkins" >}}
 {{< skillbox icon="/images/icons/Icon-Vim.svg" alt="Vim" name="Vim" >}}
 {{< skillbox icon="/images/icons/sql-icon.svg" alt="SQL" name="SQL" >}}
-{{< skillbox icon="/images/icons/adobe-icon.webp" alt="Adobe" name="Adobe Suite" >}}
+{{< skillbox name="Adobe Suite" >}}
 {{< skillbox icon="/images/icons/microsoft-office-icon.webp" alt="Microsoft Office" name="Microsoft Office" >}}
 {{< skillbox icon="/images/icons/davinci-resolve-icon.svg" alt="Davinci Resolve" name="Davinci Resolve" >}}
 {{< skillbox icon="/images/icons/typst-logo.webp" alt="Typst" name="Typst" >}}
