@@ -57,6 +57,20 @@ _August 2022 - May 2023_
 - Met and worked with technology firms in St. Louis, Missouri to experience the workplace
 - Learned and gained experience using the Agile workflow
 
+# Education
+
+## Indiana University, Bloomington Indiana
+
+_Graduated December 2026_
+
+- Bachelors of Science in Computer Science
+- Specialization: Systems
+- Minors: Environmental Science and Data Science
+- Relevant Coursework:
+  - CSCI-B 405: Applied Algorithms
+  - CSCI-P 436: Intro to Operating Systems
+  - CSCI-C 323: Mobile App Development
+
 # Skills and Tools
 
 {{< skillbox icon="/images/icons/java-icon.webp" alt="Java" name="Java" >}}
