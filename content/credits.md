@@ -55,9 +55,6 @@ Images to review:
 
 For each icon below, record the original creator or organization, source, applicable license or brand-use terms, and any modifications.
 
-- `static/images/icons/aws-cloudwatch.svg`
-- `static/images/icons/aws-lambda.svg`
-- `static/images/icons/aws-s3.svg`
 - `static/images/icons/C_Programming_Language.svg`
 - `static/images/icons/davinci-resolve-icon.svg`
 - `static/images/icons/docker.svg`

@@ -87,9 +87,9 @@ _Graduated December 2026_
 {{< skillbox icon="/images/icons/docker.svg" alt="Docker" name="Docker" >}}
 {{< skillbox icon="/images/icons/Git_icon.svg" alt="Git" name="Git" >}}
 
-{{< skillbox icon="/images/icons/aws-lambda.svg" alt="AWS Lambda" name="AWS Lambda" >}}
-{{< skillbox icon="/images/icons/aws-s3.svg" alt="AWS S3" name="AWS S3" >}}
-{{< skillbox icon="/images/icons/aws-cloudwatch.svg" alt="AWS Cloud Watch" name="AWS Cloud Watch" >}}
+{{< skillbox name="AWS Lambda" >}}
+{{< skillbox name="AWS S3" >}}
+{{< skillbox name="AWS Cloud Watch" >}}
 {{< skillbox icon="/images/icons/android-icon.svg" alt="Android" name="Android" >}}
 {{< skillbox icon="/images/icons/linux_icon.svg" alt="Linux" name="Linux/Unix" >}}
 {{< skillbox icon="/images/icons/windows-icon.webp" alt="Windows" name="Windows" >}}
