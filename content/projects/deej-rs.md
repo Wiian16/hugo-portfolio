@@ -9,9 +9,11 @@ type: "post"
 draft: true
 ---
 
+> This project is a work in progress and not ready for general use.
+
 The Deej project is one that I have been using for some time now. I built my first board (not pictured above, sorry) in 2024 and haven't been able to live without it since. It's a great solution for managing volumes for gaming, watching movies, online meetings, or really anything to do with volume on a PC.
 
-However, when I transitioned my main system to using Linux, some issues started to appear. The original Deej project it built with Windows as it's primary target, and the project hasn't been updated since July 3, 2021 at the time of writing. Some issues appeared as dependencies aged and fell out of the normal repositories, meaning I would need to compile older versions of libraries like `webkitgtk`, which can take hours, even on modern platforms. There are also issues when interfacing with Linux audio systems. On `pulseaudio`, for example, starting a game through Proton creates so many new audio channels that Deej needs to be restarted to work properly.
+However, when I transitioned my main system to using Linux, some issues started to appear. The original Deej project it built with Windows as its primary target, and the project hasn't been updated since July 3, 2021 at the time of writing. Some issues appeared as dependencies aged and fell out of the normal repositories, meaning I would need to compile older versions of libraries like `webkitgtk`, which can take hours, even on modern platforms. There are also issues when interfacing with Linux audio systems. On `pulseaudio`, for example, starting a game through Proton creates so many new audio channels that Deej needs to be restarted to work properly.
 
 For a while I dealt with these issues by adding supporting scripts to mitigate issues or by finding community forks that solved some issues I found. But I'm a software developer, and this seemed like a fun problem to dedicate some weekends to.
 
@@ -19,7 +21,7 @@ For a while I dealt with these issues by adding supporting scripts to mitigate i
 
 The original Deej project is written in Go, a language that I am unfortunately unfamiliar with. I am familiar with Rust, however, and Rust is a language that is good at handling everything as low as reading data from a serial connection to interfacing with system audio, and the ecosystem has so many amazing libraries that it's hard to pass up.
 
-There were a lot of systemic issues that I'd been hitting with the Go version, which I will discuss later, that also contributed to my decision of re-writing this in Rust. I decided to start with a clean slate, and implement a soft version of clean-room engineering: I did not reference the original code unless necessary, I only used my knowledge of the protocols, formats, and behaviors to create this new version.
+There were a lot of systemic issues that I'd been hitting with the Go version, which I will discuss later, that also contributed to my decision of rewriting this in Rust. I decided to start with a clean slate, and implement a soft version of clean-room engineering: I did not reference the original code unless necessary, I only used my knowledge of the protocols, formats, and behaviors to create this new version.
 
 ## Goals
 
@@ -27,7 +29,7 @@ I had several goals that acted as guiding principles while I was designing my po
 
 ### 1. Backwards Compatibility
 
-I wanted this port to be compatible with everything else that the original version uses. This means that I don't need to re-write my configs or create a new Arduino script to transmit slider values. The config file structure and Arduino code are unchanged in this port.
+I wanted this port to be compatible with everything else that the original version uses. This means that I don't need to rewrite my configs or create a new Arduino script to transmit slider values. The config file structure and Arduino code are unchanged in this port.
 
 ### 2. Cross-Platform Possibility
 
@@ -67,7 +69,7 @@ There was a very large problem with this crate though. It uses C-style structs a
 
 It is a wrapper that provides a struct that translates between `libpulse-binding` and a Rusty async-await style API. It manages a dedicated thread for communicating with PulseAudio, receiving callbacks from the C library and translating them into async-await style functions, and converting the received, borrowed structs from C into owned Rust versions.
 
-This layer is what allows the PulseAudio adapter for the Deej engine to remain relatively simple and enables me to add more complex features, such as keeping a registry of open channels to avoid overwriting other audio app's changes. Coincidentally, this elegant solution also solved issues like requiring a restart if too many channels are created and destroyed at once, such as when a Proton game is launched.
+This layer is what allows the PulseAudio adapter for the Deej engine to remain relatively simple and enables me to add more complex features, such as keeping a registry of open channels to avoid overwriting other audio apps' changes. Coincidentally, this elegant solution also solved issues like requiring a restart if too many channels are created and destroyed at once, such as when a Proton game is launched.
 
 # Future Work
 
