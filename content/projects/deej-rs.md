@@ -11,7 +11,7 @@ draft: true
 
 The Deej project is one that I have been using for some time now. I built my first board (not pictured above, sorry) in 2024 and haven't been able to live without it since. It's a great solution for managing volumes for gaming, watching movies, online meetings, or really anything to do with volume on a PC.
 
-However, when I transitioned my main system to using Linux, some issues started to appear. The original Deej project it built with Windows first, and the project hasn't been updated in five years at the time of writing. Some issues appeared as dependencies aged and fell out of the normal repositories, meaning I would need to compile older versions of libraries like `webkitgtk`, which can take hours, even on modern platforms. There are also issues when interfacing with Linux audio systems. On `pulseaudio`, for example, starting a game through Proton creates so many new audio channels that Deej needs to be restarted to work properly.
+However, when I transitioned my main system to using Linux, some issues started to appear. The original Deej project it built with Windows as it's primary target, and the project hasn't been updated since July 3, 2021 at the time of writing. Some issues appeared as dependencies aged and fell out of the normal repositories, meaning I would need to compile older versions of libraries like `webkitgtk`, which can take hours, even on modern platforms. There are also issues when interfacing with Linux audio systems. On `pulseaudio`, for example, starting a game through Proton creates so many new audio channels that Deej needs to be restarted to work properly.
 
 For a while I dealt with these issues by adding supporting scripts to mitigate issues or by finding community forks that solved some issues I found. But I'm a software developer, and this seemed like a fun problem to dedicate some weekends to.
 
@@ -39,7 +39,7 @@ This app is designed to run at all times on a computer and may get heavily used 
 
 ### 4. Ease of Use
 
-This is where some new features come in. I want this app to be as plug-and-play as possible. This means keeping some original features such as live config reloading, but also adding some. For easier debugging, there are selectable log levels with meaningful output. For better customization, a config flag has been added to allow using different configurations. In the future I also plan to add a `systemd` service to make setup even easier.
+This is where some new features come in. I want this app to be as plug-and-play as possible. This means keeping some original features such as live config reloading, but also adding some. For easier debugging, there are selectable log levels with meaningful output. For better customization, a config flag has been added to allow using different configurations and keeping the config file in a different location than the binary. In the future I also plan to add a `systemd` service to make setup even easier.
 
 # The Code
 
@@ -61,11 +61,11 @@ As I stated above, I used a clean-room style approach to this project, which mea
 
 The `pulseaudio-wrapper` crate in this project was very important to getting this system to work on Linux. I chose to implement a PulseAudio system first, since that allows compatibility with PulseAudio and PipeWire, two commonly used audio systems, and my chosen systems.
 
-However, there was not a Rust library that allowed for natively changing channel volumes. The only options were either too simple for what Deej needs to do, or were just a binding to the native C PulseAudio library (the `pulseaudio-binding` crate). Because I needed fairly granular control over the audio system, I needed the full API provided by `pulseaudio-binding`.
+However, there was not a Rust library that allowed for natively changing channel volumes. The only options were either too simple for what Deej needs to do, or were just a binding to the native C PulseAudio library (the `libpulse-binding` crate). Because I needed fairly granular control over the audio system, I needed the full API provided by `libpulse-binding`.
 
 There was a very large problem with this crate though. It uses C-style structs and callback functions for asynchronous programming. I need Rust structs that my program can own and use to manage volumes and functions that work with the async-await style of `tokio`. This is where I started writing `pulseaudio-wrapper`.
 
-It is a wrapper that provides a struct that translates between `pulseaudio-binding` and a Rusty async-await style API. It manages a dedicated thread for communicating with PulseAudio, receiving callbacks from the C library and translating them into async-await style functions, and converting the received, borrowed structs from C into owned Rust versions.
+It is a wrapper that provides a struct that translates between `libpulse-binding` and a Rusty async-await style API. It manages a dedicated thread for communicating with PulseAudio, receiving callbacks from the C library and translating them into async-await style functions, and converting the received, borrowed structs from C into owned Rust versions.
 
 This layer is what allows the PulseAudio adapter for the Deej engine to remain relatively simple and enables me to add more complex features, such as keeping a registry of open channels to avoid overwriting other audio app's changes. Coincidentally, this elegant solution also solved issues like requiring a restart if too many channels are created and destroyed at once, such as when a Proton game is launched.
 
@@ -82,3 +82,4 @@ This project is not yet complete, and I have several features that I plan on add
 
 - [Github repo](https://github.com/Wiian16/deej-rs)
 - [Upstream Repo](https://github.com/omriharel/deej)
+- [Image: deej build illustration by Omri Harel](https://github.com/omriharel/deej/blob/master/assets/build-3d-annotated.png) (converted to webp)
