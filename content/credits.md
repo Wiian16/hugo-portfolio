@@ -71,12 +71,26 @@ Images to review:
 - **Source:** https://www.docker.com/company/newsroom/media-resources/
 - **License or permission:** Docker and the Docker logo are trademarks or registered trademarks of Docker, Inc. in the United States and/or other countries.
 
+**Image:** [`static/images/icons/express.svg`](/images/icons/express.svg)
+
+- **Creator:** OpenJS Foundation
+- **Source:** https://expressjs.com/en/resources/community/#expressjs-logo
+- **License or permission:** [Creative Commons Attribution 4.0 International License](https://creativecommons.org/licenses/by/4.0/)
+
+**Image:** [`static/images/icons/Git_icon.svg`](/images/icons/Git_icon.svg)
+
+- **Creator:** Jason Long
+- **Source:** https://git-scm.com/community/logos
+- **License or permission:** [Creative Commons Attribution 3.0 Unported (CC BY 3.0)](https://creativecommons.org/licenses/by/3.0/deed.en)
+
+**Image:** [`static/images/icons/Icon-Vim.svg`](/images/icons/Icon-Vim.svg)
+
+- **Creator:** Bram Moolenaar and the Vim Project
+- **Source:** https://www.vim.org/logos.php
+- **License or permission:** [Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International Public License](https://github.com/vim-jp/icon/blob/master/LICENSE)
+
 For each icon below, record the original creator or organization, source, applicable license or brand-use terms, and any modifications.
 
-- `static/images/icons/docker.svg`
-- `static/images/icons/express.svg`
-- `static/images/icons/Git_icon.svg`
-- `static/images/icons/Icon-Vim.svg`
 - `static/images/icons/java-icon.svg`
 - `static/images/icons/java-icon.webp`
 - `static/images/icons/jenkins.svg`
