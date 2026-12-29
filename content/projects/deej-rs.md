@@ -13,7 +13,7 @@ draft: true
 
 The Deej project is one that I have been using for some time now. I built my first board (not pictured above, sorry) in 2024 and haven't been able to live without it since. It's a great solution for managing volumes for gaming, watching movies, online meetings, or really anything to do with volume on a PC.
 
-However, when I transitioned my main system to using Linux, some issues started to appear. The original Deej project it built with Windows as its primary target, and the project hasn't been updated since July 3, 2021 at the time of writing. Some issues appeared as dependencies aged and fell out of the normal repositories, meaning I would need to compile older versions of libraries like `webkitgtk`, which can take hours, even on modern platforms. There are also issues when interfacing with Linux audio systems. On `pulseaudio`, for example, starting a game through Proton creates so many new audio channels that Deej needs to be restarted to work properly.
+However, when I transitioned my main system to using Linux, some issues started to appear. The original Deej project it built with Windows as its primary target, and the project hasn't been updated since July 3, 2021 at the time of writing. Some issues appeared as dependencies aged and fell out of the normal repositories, meaning I would need to compile older versions of libraries like `webkitgtk`, which can take hours, even on modern platforms. There are also issues when interfacing with Linux audio systems. On PulseAudio, for example, starting a game through Proton creates and destroys so many new audio channels that Deej needs to be restarted to work properly.
 
 For a while I dealt with these issues by adding supporting scripts to mitigate issues or by finding community forks that solved some issues I found. But I'm a software developer, and this seemed like a fun problem to dedicate some weekends to.
 
@@ -49,7 +49,7 @@ The workspace is split into three crates:
 
 - **deej-rs:** the command-line interface (CLI), handles the CLI arguments, config reading, logging config, and manages the `tokio` async runtime
 - **deej-lib:** contains the main engine, handles reading sliders, noise reduction, and orchestrating audio updates
-- **pulseaudio-wrapper:** a Rusty async wrapper for the Rust bindings into the `pulseaudio` C library, more about this in a moment
+- **pulseaudio-wrapper:** a Rusty async wrapper for the Rust bindings into the PulseAudio C library, more about this in a moment
 
 ## The Engine
 
