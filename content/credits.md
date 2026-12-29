@@ -95,9 +95,20 @@ Images to review:
 - **Source:** https://wiki.openjdk.org/spaces/duke/overview
 - **License or permission:** [New BSD License](https://opensource.org/license/bsd-3-clause)
 
+**Image:** [`static/images/icons/jenkins.svg`](/images/icons/jenkins.svg)
+
+- **Creator:** [Jenkins project](https://jenkins.io/)
+- **Source:** https://wiki.jenkins-ci.org/JENKINS/Logo.html
+- **License or permission:** [Creative Commons Attribution-ShareAlike 3.0 Unported License (CC BY-SA 3.0)](https://creativecommons.org/licenses/by-sa/3.0/deed.en)
+
+**Image:** [`static/images/icons/javascript-icon.svg`](/images/icons/javascript-icon.svg)
+
+- **Creator:** Christopher Williams
+- **Source:** https://github.com/voodootikigod/logo.js
+- **License or permission:** Copyright © 2011 Christopher Williams, [MIT License](https://opensource.org/license/mit)
+
   For each icon below, record the original creator or organization, source, applicable license or brand-use terms, and any modifications.
 
-- `static/images/icons/jenkins.svg`
 - `static/images/icons/javascript-icon.webp`
 - `static/images/icons/kotlin-icon.svg`
 - `static/images/icons/linux_icon.svg`

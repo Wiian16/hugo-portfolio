@@ -76,7 +76,7 @@ _Graduated December 2026_
 {{< skillbox icon="/images/icons/java-icon.svg" alt="Java" name="Java" >}}
 {{< skillbox icon="/images/icons/C_Programming_Language.svg" alt="C Programming Language" name="C (Language)" >}}
 {{< skillbox icon="/images/icons/python-logo.webp" alt="Python" name="Python" >}}
-{{< skillbox icon="/images/icons/javascript-icon.webp" alt="JavaScript" name="JavaScript" >}}
+{{< skillbox icon="/images/icons/javascript-icon.svg" alt="JavaScript" name="JavaScript" >}}
 {{< skillbox icon="/images/icons/typescript-logo.svg" alt="TypeScript" name="TypeScript" >}}
 {{< skillbox icon="/images/icons/rustacean.svg" alt="Rust" name="Rust" >}}
 {{< skillbox icon="/images/icons/kotlin-icon.svg" alt="Kotlin" name="Kotlin" >}}
