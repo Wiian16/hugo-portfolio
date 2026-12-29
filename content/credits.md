@@ -89,10 +89,14 @@ Images to review:
 - **Source:** https://www.vim.org/logos.php
 - **License or permission:** [Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International Public License](https://github.com/vim-jp/icon/blob/master/LICENSE)
 
-For each icon below, record the original creator or organization, source, applicable license or brand-use terms, and any modifications.
+**Image:** [`static/images/icons/java-icon.svg`](/images/icons/java-icon.svg)
 
-- `static/images/icons/java-icon.svg`
-- `static/images/icons/java-icon.webp`
+- **Creator:** OpenJDK Duke Project
+- **Source:** https://wiki.openjdk.org/spaces/duke/overview
+- **License or permission:** [New BSD License](https://opensource.org/license/bsd-3-clause)
+
+  For each icon below, record the original creator or organization, source, applicable license or brand-use terms, and any modifications.
+
 - `static/images/icons/jenkins.svg`
 - `static/images/icons/javascript-icon.webp`
 - `static/images/icons/kotlin-icon.svg`

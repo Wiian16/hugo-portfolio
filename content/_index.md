@@ -73,7 +73,7 @@ _Graduated December 2026_
 
 # Skills and Tools
 
-{{< skillbox icon="/images/icons/java-icon.webp" alt="Java" name="Java" >}}
+{{< skillbox icon="/images/icons/java-icon.svg" alt="Java" name="Java" >}}
 {{< skillbox icon="/images/icons/C_Programming_Language.svg" alt="C Programming Language" name="C (Language)" >}}
 {{< skillbox icon="/images/icons/python-logo.webp" alt="Python" name="Python" >}}
 {{< skillbox icon="/images/icons/javascript-icon.webp" alt="JavaScript" name="JavaScript" >}}
